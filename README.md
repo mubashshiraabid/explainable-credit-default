@@ -1,4 +1,4 @@
-# Explainable Credit Default Prediction
+﻿# Explainable Credit Default Prediction
 
 ## Project Overview
 
@@ -81,4 +81,4 @@ ChatGPT was used to assist with Python implementation, debugging, explanation in
 
 ## Deployment
 
-Streamlit Community Cloud link will be added following successful deployment.
+https://explainable-credit-default.streamlit.app/
